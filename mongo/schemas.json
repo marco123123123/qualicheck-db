@@ -1,0 +1,612 @@
+{
+  "historialLotes": {
+    "$jsonSchema": {
+      "bsonType": "object",
+      "title": "Historial de calidad de un lote",
+      "required": [
+        "_id",
+        "idLote",
+        "empresa",
+        "producto",
+        "linea",
+        "fechaFabricacion",
+        "cantidadUnidades",
+        "estado",
+        "inspecciones",
+        "resumen"
+      ],
+      "properties": {
+        "_id": {
+          "bsonType": "string",
+          "pattern": "^L-[A-Z]{3}[0-9]{2}-[0-9]{4}-[0-9]{2}$",
+          "description": "Código de trazabilidad del lote"
+        },
+        "idLote": {
+          "bsonType": "int",
+          "minimum": 1
+        },
+        "empresa": {
+          "bsonType": "object",
+          "required": [
+            "ruc",
+            "razonSocial"
+          ],
+          "properties": {
+            "ruc": {
+              "bsonType": "string",
+              "pattern": "^[0-9]{11}$"
+            },
+            "razonSocial": {
+              "bsonType": "string"
+            }
+          }
+        },
+        "producto": {
+          "bsonType": "object",
+          "required": [
+            "codigo",
+            "nombre",
+            "categoria"
+          ],
+          "properties": {
+            "codigo": {
+              "bsonType": "string"
+            },
+            "nombre": {
+              "bsonType": "string"
+            },
+            "categoria": {
+              "bsonType": "string"
+            }
+          }
+        },
+        "linea": {
+          "bsonType": "object",
+          "required": [
+            "nombre",
+            "planta"
+          ],
+          "properties": {
+            "nombre": {
+              "bsonType": "string"
+            },
+            "planta": {
+              "bsonType": "string"
+            }
+          }
+        },
+        "fechaFabricacion": {
+          "bsonType": "date"
+        },
+        "cantidadUnidades": {
+          "bsonType": "int",
+          "minimum": 1
+        },
+        "estado": {
+          "enum": [
+            "Pendiente",
+            "Aprobado",
+            "Rechazado"
+          ]
+        },
+        "decision": {
+          "bsonType": "object",
+          "required": [
+            "supervisor",
+            "fecha"
+          ],
+          "properties": {
+            "supervisor": {
+              "bsonType": "string"
+            },
+            "fecha": {
+              "bsonType": "date"
+            }
+          }
+        },
+        "inspecciones": {
+          "bsonType": "array",
+          "items": {
+            "bsonType": "object",
+            "required": [
+              "etapa",
+              "fecha",
+              "inspector",
+              "cantidadMuestra",
+              "resultado",
+              "resultados"
+            ],
+            "properties": {
+              "etapa": {
+                "enum": [
+                  "Materia prima",
+                  "En proceso",
+                  "Producto terminado"
+                ]
+              },
+              "orden": {
+                "bsonType": "int",
+                "minimum": 1,
+                "maximum": 3
+              },
+              "fecha": {
+                "bsonType": "date"
+              },
+              "inspector": {
+                "bsonType": "string"
+              },
+              "cantidadMuestra": {
+                "bsonType": "int",
+                "minimum": 1
+              },
+              "resultado": {
+                "enum": [
+                  "Conforme",
+                  "No conforme",
+                  "Observado"
+                ]
+              },
+              "observacion": {
+                "bsonType": "string"
+              },
+              "resultados": {
+                "bsonType": "array",
+                "minItems": 1,
+                "items": {
+                  "bsonType": "object",
+                  "required": [
+                    "criterio",
+                    "tipoEvaluacion",
+                    "cumple"
+                  ],
+                  "properties": {
+                    "criterio": {
+                      "bsonType": "string"
+                    },
+                    "tipoEvaluacion": {
+                      "enum": [
+                        "Cuantitativo",
+                        "Cualitativo"
+                      ]
+                    },
+                    "valorMedido": {
+                      "bsonType": [
+                        "double",
+                        "int",
+                        "decimal"
+                      ]
+                    },
+                    "unidadMedida": {
+                      "bsonType": "string"
+                    },
+                    "valorObservado": {
+                      "bsonType": "string"
+                    },
+                    "cumple": {
+                      "bsonType": "bool"
+                    }
+                  }
+                }
+              },
+              "defectos": {
+                "bsonType": "array",
+                "items": {
+                  "bsonType": "object",
+                  "required": [
+                    "tipo",
+                    "severidad",
+                    "cantidadAfectada"
+                  ],
+                  "properties": {
+                    "tipo": {
+                      "bsonType": "string"
+                    },
+                    "severidad": {
+                      "enum": [
+                        "Crítico",
+                        "Grave",
+                        "Leve"
+                      ]
+                    },
+                    "cantidadAfectada": {
+                      "bsonType": "int",
+                      "minimum": 1
+                    },
+                    "observacion": {
+                      "bsonType": "string"
+                    },
+                    "accionCorrectiva": {
+                      "bsonType": "object",
+                      "required": [
+                        "descripcion",
+                        "responsable",
+                        "fechaInicio",
+                        "fechaLimite",
+                        "estado"
+                      ],
+                      "properties": {
+                        "descripcion": {
+                          "bsonType": "string",
+                          "minLength": 5
+                        },
+                        "responsable": {
+                          "bsonType": "string"
+                        },
+                        "fechaInicio": {
+                          "bsonType": "date"
+                        },
+                        "fechaLimite": {
+                          "bsonType": "date"
+                        },
+                        "fechaCierre": {
+                          "bsonType": "date"
+                        },
+                        "estado": {
+                          "enum": [
+                            "Pendiente",
+                            "En proceso",
+                            "Cerrada"
+                          ]
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "resumen": {
+          "bsonType": "object",
+          "required": [
+            "inspecciones",
+            "unidadesInspeccionadas",
+            "unidadesDefectuosas",
+            "tasaDefectos"
+          ],
+          "properties": {
+            "inspecciones": {
+              "bsonType": "int",
+              "minimum": 0
+            },
+            "unidadesInspeccionadas": {
+              "bsonType": "int",
+              "minimum": 0
+            },
+            "unidadesDefectuosas": {
+              "bsonType": "int",
+              "minimum": 0
+            },
+            "tasaDefectos": {
+              "bsonType": [
+                "double",
+                "int"
+              ],
+              "minimum": 0,
+              "maximum": 100
+            }
+          }
+        }
+      }
+    }
+  },
+  "fichasProducto": {
+    "$jsonSchema": {
+      "bsonType": "object",
+      "title": "Ficha técnica de un producto",
+      "required": [
+        "_id",
+        "nombre",
+        "categoria",
+        "empresa",
+        "especificaciones",
+        "criterios",
+        "totalReclamos",
+        "ultimosReclamos"
+      ],
+      "properties": {
+        "_id": {
+          "bsonType": "string",
+          "pattern": "^[A-Z]{3}-[A-Z0-9-]+$",
+          "description": "Código (SKU) del producto"
+        },
+        "nombre": {
+          "bsonType": "string",
+          "minLength": 3
+        },
+        "descripcion": {
+          "bsonType": "string"
+        },
+        "categoria": {
+          "enum": [
+            "Envases",
+            "Botellas",
+            "Tapas",
+            "Prendas",
+            "Conservas",
+            "Bebidas"
+          ]
+        },
+        "empresa": {
+          "bsonType": "object",
+          "required": [
+            "ruc",
+            "razonSocial"
+          ],
+          "properties": {
+            "ruc": {
+              "bsonType": "string",
+              "pattern": "^[0-9]{11}$"
+            },
+            "razonSocial": {
+              "bsonType": "string"
+            }
+          }
+        },
+        "especificaciones": {
+          "bsonType": "object",
+          "minProperties": 1,
+          "description": "Atributos propios de cada categoría (estructura flexible)"
+        },
+        "criterios": {
+          "bsonType": "array",
+          "minItems": 1,
+          "items": {
+            "bsonType": "object",
+            "required": [
+              "etapa",
+              "nombre",
+              "tipoEvaluacion",
+              "condicion"
+            ],
+            "properties": {
+              "etapa": {
+                "enum": [
+                  "Materia prima",
+                  "En proceso",
+                  "Producto terminado"
+                ]
+              },
+              "nombre": {
+                "bsonType": "string"
+              },
+              "tipoEvaluacion": {
+                "enum": [
+                  "Cuantitativo",
+                  "Cualitativo"
+                ]
+              },
+              "minimo": {
+                "bsonType": [
+                  "double",
+                  "int"
+                ]
+              },
+              "maximo": {
+                "bsonType": [
+                  "double",
+                  "int"
+                ]
+              },
+              "unidad": {
+                "bsonType": "string"
+              },
+              "condicion": {
+                "bsonType": "string"
+              }
+            }
+          }
+        },
+        "totalReclamos": {
+          "bsonType": "int",
+          "minimum": 0
+        },
+        "ultimosReclamos": {
+          "bsonType": "array",
+          "maxItems": 3,
+          "description": "Subconjunto con los 3 reclamos más recientes",
+          "items": {
+            "bsonType": "object",
+            "required": [
+              "reclamoId",
+              "fecha",
+              "motivo",
+              "estado"
+            ],
+            "properties": {
+              "reclamoId": {
+                "bsonType": "string",
+                "pattern": "^R-[0-9]{4}$"
+              },
+              "fecha": {
+                "bsonType": "date"
+              },
+              "motivo": {
+                "bsonType": "string"
+              },
+              "estado": {
+                "enum": [
+                  "Abierto",
+                  "En atención",
+                  "Cerrado"
+                ]
+              }
+            }
+          }
+        },
+        "version": {
+          "bsonType": "int",
+          "minimum": 1
+        },
+        "actualizado": {
+          "bsonType": "date"
+        }
+      }
+    }
+  },
+  "reclamosCliente": {
+    "$jsonSchema": {
+      "bsonType": "object",
+      "title": "Reclamo de un cliente con su seguimiento",
+      "required": [
+        "_id",
+        "fechaReclamo",
+        "motivo",
+        "estado",
+        "cliente",
+        "despacho",
+        "lote",
+        "seguimiento"
+      ],
+      "properties": {
+        "_id": {
+          "bsonType": "string",
+          "pattern": "^R-[0-9]{4}$"
+        },
+        "fechaReclamo": {
+          "bsonType": "date"
+        },
+        "motivo": {
+          "bsonType": "string",
+          "minLength": 3
+        },
+        "detalle": {
+          "bsonType": "string",
+          "maxLength": 500
+        },
+        "estado": {
+          "enum": [
+            "Abierto",
+            "En atención",
+            "Cerrado"
+          ]
+        },
+        "empresaRuc": {
+          "bsonType": "string",
+          "pattern": "^[0-9]{11}$"
+        },
+        "cliente": {
+          "bsonType": "object",
+          "required": [
+            "tipoDocumento",
+            "numeroDocumento",
+            "nombre"
+          ],
+          "properties": {
+            "tipoDocumento": {
+              "enum": [
+                "DNI",
+                "RUC",
+                "CE"
+              ]
+            },
+            "numeroDocumento": {
+              "bsonType": "string",
+              "pattern": "^[0-9]{8,12}$"
+            },
+            "nombre": {
+              "bsonType": "string"
+            }
+          }
+        },
+        "despacho": {
+          "bsonType": "object",
+          "required": [
+            "codigo",
+            "fecha",
+            "cantidad"
+          ],
+          "properties": {
+            "codigo": {
+              "bsonType": "string"
+            },
+            "fecha": {
+              "bsonType": "date"
+            },
+            "cantidad": {
+              "bsonType": "int",
+              "minimum": 1
+            }
+          }
+        },
+        "lote": {
+          "bsonType": "object",
+          "required": [
+            "codigo",
+            "productoCodigo",
+            "producto"
+          ],
+          "properties": {
+            "codigo": {
+              "bsonType": "string",
+              "pattern": "^L-"
+            },
+            "productoCodigo": {
+              "bsonType": "string"
+            },
+            "producto": {
+              "bsonType": "string"
+            }
+          }
+        },
+        "seguimiento": {
+          "bsonType": "array",
+          "minItems": 1,
+          "items": {
+            "bsonType": "object",
+            "required": [
+              "fecha",
+              "estado",
+              "comentario",
+              "usuario"
+            ],
+            "properties": {
+              "fecha": {
+                "bsonType": "date"
+              },
+              "estado": {
+                "enum": [
+                  "Abierto",
+                  "En atención",
+                  "Cerrado"
+                ]
+              },
+              "comentario": {
+                "bsonType": "string"
+              },
+              "usuario": {
+                "bsonType": "string"
+              }
+            }
+          }
+        },
+        "evidencias": {
+          "bsonType": "array",
+          "items": {
+            "bsonType": "object",
+            "required": [
+              "tipo",
+              "url"
+            ],
+            "properties": {
+              "tipo": {
+                "enum": [
+                  "foto",
+                  "video",
+                  "documento"
+                ]
+              },
+              "url": {
+                "bsonType": "string",
+                "pattern": "^https://"
+              }
+            }
+          }
+        },
+        "respuesta": {
+          "bsonType": "string"
+        }
+      }
+    }
+  }
+}

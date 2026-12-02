@@ -1,0 +1,296 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "historialLotes",
+  "type": "object",
+  "required": [
+    "_id",
+    "idLote",
+    "empresa",
+    "producto",
+    "linea",
+    "fechaFabricacion",
+    "cantidadUnidades",
+    "estado",
+    "inspecciones",
+    "resumen"
+  ],
+  "properties": {
+    "_id": {
+      "type": "string",
+      "description": "Código de trazabilidad del lote",
+      "pattern": "^L-[A-Z]{3}[0-9]{2}-[0-9]{4}-[0-9]{2}$"
+    },
+    "idLote": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "empresa": {
+      "type": "object",
+      "required": [
+        "ruc",
+        "razonSocial"
+      ],
+      "properties": {
+        "ruc": {
+          "type": "string",
+          "pattern": "^[0-9]{11}$"
+        },
+        "razonSocial": {
+          "type": "string"
+        }
+      }
+    },
+    "producto": {
+      "type": "object",
+      "required": [
+        "codigo",
+        "nombre",
+        "categoria"
+      ],
+      "properties": {
+        "codigo": {
+          "type": "string"
+        },
+        "nombre": {
+          "type": "string"
+        },
+        "categoria": {
+          "type": "string"
+        }
+      }
+    },
+    "linea": {
+      "type": "object",
+      "required": [
+        "nombre",
+        "planta"
+      ],
+      "properties": {
+        "nombre": {
+          "type": "string"
+        },
+        "planta": {
+          "type": "string"
+        }
+      }
+    },
+    "fechaFabricacion": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "cantidadUnidades": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "estado": {
+      "enum": [
+        "Pendiente",
+        "Aprobado",
+        "Rechazado"
+      ]
+    },
+    "decision": {
+      "type": "object",
+      "required": [
+        "supervisor",
+        "fecha"
+      ],
+      "properties": {
+        "supervisor": {
+          "type": "string"
+        },
+        "fecha": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "inspecciones": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "etapa",
+          "fecha",
+          "inspector",
+          "cantidadMuestra",
+          "resultado",
+          "resultados"
+        ],
+        "properties": {
+          "etapa": {
+            "enum": [
+              "Materia prima",
+              "En proceso",
+              "Producto terminado"
+            ]
+          },
+          "orden": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 3
+          },
+          "fecha": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "inspector": {
+            "type": "string"
+          },
+          "cantidadMuestra": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "resultado": {
+            "enum": [
+              "Conforme",
+              "No conforme",
+              "Observado"
+            ]
+          },
+          "observacion": {
+            "type": "string"
+          },
+          "resultados": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "criterio",
+                "tipoEvaluacion",
+                "cumple"
+              ],
+              "properties": {
+                "criterio": {
+                  "type": "string"
+                },
+                "tipoEvaluacion": {
+                  "enum": [
+                    "Cuantitativo",
+                    "Cualitativo"
+                  ]
+                },
+                "valorMedido": {
+                  "type": [
+                    "number",
+                    "integer",
+                    "number"
+                  ]
+                },
+                "unidadMedida": {
+                  "type": "string"
+                },
+                "valorObservado": {
+                  "type": "string"
+                },
+                "cumple": {
+                  "type": "boolean"
+                }
+              }
+            }
+          },
+          "defectos": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "tipo",
+                "severidad",
+                "cantidadAfectada"
+              ],
+              "properties": {
+                "tipo": {
+                  "type": "string"
+                },
+                "severidad": {
+                  "enum": [
+                    "Crítico",
+                    "Grave",
+                    "Leve"
+                  ]
+                },
+                "cantidadAfectada": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "observacion": {
+                  "type": "string"
+                },
+                "accionCorrectiva": {
+                  "type": "object",
+                  "required": [
+                    "descripcion",
+                    "responsable",
+                    "fechaInicio",
+                    "fechaLimite",
+                    "estado"
+                  ],
+                  "properties": {
+                    "descripcion": {
+                      "type": "string",
+                      "minLength": 5
+                    },
+                    "responsable": {
+                      "type": "string"
+                    },
+                    "fechaInicio": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "fechaLimite": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "fechaCierre": {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    "estado": {
+                      "enum": [
+                        "Pendiente",
+                        "En proceso",
+                        "Cerrada"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "resumen": {
+      "type": "object",
+      "required": [
+        "inspecciones",
+        "unidadesInspeccionadas",
+        "unidadesDefectuosas",
+        "tasaDefectos"
+      ],
+      "properties": {
+        "inspecciones": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unidadesInspeccionadas": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unidadesDefectuosas": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "tasaDefectos": {
+          "type": [
+            "number",
+            "integer"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,3514 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "width": 4377,
+    "height": 2122,
+    "scrollTop": 0,
+    "scrollLeft": 0,
+    "zoomLevel": 0.6,
+    "show": 289,
+    "database": 2,
+    "databaseName": "QualiCheckDB",
+    "canvasType": "ERD",
+    "language": 1,
+    "tableNameCase": 4,
+    "columnNameCase": 2,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "relationshipOptimization": false,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": -1,
+    "ignoreSaveSettings": 0
+  },
+  "doc": {
+    "tableIds": [
+      "2ed6e3c8fb544dfa92c66",
+      "ba0aec259ded42a4a0b42",
+      "fb6b5bda83a44664a9e91",
+      "41bf9f68f87b4834b47fa",
+      "3890e8548f0e467a94134",
+      "4b278d7ce8f24124bdef7",
+      "337dbfc7ee3b4326b7a23",
+      "9a82b4cd9a0f4830ac411",
+      "0224f5208e044932b8788",
+      "8265fa675bbe44fea096e",
+      "a68afb717de3407190350",
+      "a47dc1f1cdaa41409b5f9",
+      "ed9e311f7d9d406ca7111",
+      "378e1c9dd24d49ef8813d",
+      "2d1188c6a91c4a09baa7a",
+      "5201f27d43b744d986e10",
+      "90eddd68be944c6889708",
+      "793bd7d3ebb14603be2c2",
+      "b2f00ec1211c48579fdf0"
+    ],
+    "relationshipIds": [
+      "9be8687fa1f54720bffae",
+      "013aba94114a477183a7d",
+      "7c691ce4d573487095920",
+      "79268c3d8ae44965b67f8",
+      "64b8034741ab4293b4306",
+      "627726e543e54bccb3280",
+      "12b3749f290b4ae69b8a5",
+      "6be7693a053d462ba54d6",
+      "a36731baee054846b0ba7",
+      "e061f02d0ffa4d4da523c",
+      "f398d2acee94445680616",
+      "6afaaaa66b0845edad6b3",
+      "16021a193ee34186b61f8",
+      "93b5b971ff32481dadcd4",
+      "57167259da92433499eb2",
+      "46de85be36354596b115d",
+      "c8837de40b834e2d9ace3",
+      "0482456dc4e6424db2a8e"
+    ],
+    "indexIds": [],
+    "memoIds": []
+  },
+  "collections": {
+    "tableEntities": {
+      "2ed6e3c8fb544dfa92c66": {
+        "id": "2ed6e3c8fb544dfa92c66",
+        "name": "Empresa",
+        "comment": "Empresa manufacturera que usa el sistema.",
+        "columnIds": [
+          "61f35c5467c54b2e9199c",
+          "2efa620583b149f4a3551",
+          "18978ed2b4d3409aa2fdc",
+          "9df97fcc827147f6b3125",
+          "cf44d2d1d61e4b8695a20",
+          "7b8ecb3b506a4311b19fd",
+          "d1e6ad738e464539b24e0"
+        ],
+        "seqColumnIds": [
+          "61f35c5467c54b2e9199c",
+          "2efa620583b149f4a3551",
+          "18978ed2b4d3409aa2fdc",
+          "9df97fcc827147f6b3125",
+          "cf44d2d1d61e4b8695a20",
+          "7b8ecb3b506a4311b19fd",
+          "d1e6ad738e464539b24e0"
+        ],
+        "ui": {
+          "x": 85,
+          "y": 673,
+          "zIndex": 2,
+          "widthName": 64,
+          "widthComment": 262,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "ba0aec259ded42a4a0b42": {
+        "id": "ba0aec259ded42a4a0b42",
+        "name": "Planta",
+        "comment": "Planta o local de fabricación de una empresa.",
+        "columnIds": [
+          "52294cd76c734cd08c185",
+          "1c4f846b218c41f48eba5",
+          "846631e2921a4d23b714f",
+          "36db84c555904ac096448",
+          "acad337ae3b1422f92810"
+        ],
+        "seqColumnIds": [
+          "52294cd76c734cd08c185",
+          "1c4f846b218c41f48eba5",
+          "846631e2921a4d23b714f",
+          "36db84c555904ac096448",
+          "acad337ae3b1422f92810"
+        ],
+        "ui": {
+          "x": 658,
+          "y": 738,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 287,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "fb6b5bda83a44664a9e91": {
+        "id": "fb6b5bda83a44664a9e91",
+        "name": "LineaProduccion",
+        "comment": "Línea de producción dentro de una planta.",
+        "columnIds": [
+          "271e4e732f1e4344986bc",
+          "60629f32f74e47ac8e7cb",
+          "e2ca57b30a4e42feb8574",
+          "1094d5668a264c909bd49"
+        ],
+        "seqColumnIds": [
+          "271e4e732f1e4344986bc",
+          "60629f32f74e47ac8e7cb",
+          "e2ca57b30a4e42feb8574",
+          "1094d5668a264c909bd49"
+        ],
+        "ui": {
+          "x": 1211,
+          "y": 762,
+          "zIndex": 2,
+          "widthName": 128,
+          "widthComment": 262,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "41bf9f68f87b4834b47fa": {
+        "id": "41bf9f68f87b4834b47fa",
+        "name": "Rol",
+        "comment": "Cargo del empleado en el sistema (administrador, supervisor de calidad, operario).",
+        "columnIds": [
+          "8e17f95b8dd64053a84e0",
+          "604d9a2516324389a8d6f",
+          "9e8f5edf63d742b28a0e7"
+        ],
+        "seqColumnIds": [
+          "8e17f95b8dd64053a84e0",
+          "604d9a2516324389a8d6f",
+          "9e8f5edf63d742b28a0e7"
+        ],
+        "ui": {
+          "x": 89,
+          "y": 489,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 516,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "3890e8548f0e467a94134": {
+        "id": "3890e8548f0e467a94134",
+        "name": "Empleado",
+        "comment": "Trabajador que realiza las inspecciones de calidad.",
+        "columnIds": [
+          "bec8b0d8972743c6a3c53",
+          "acb0efc7a02f4a53b2281",
+          "c6627b14d1b944b3a3472",
+          "8944a61ad100483192a3f",
+          "fd82713123774450bea42",
+          "d5a3a221db254678852b7",
+          "2f566a85e2be4ac1b4950"
+        ],
+        "seqColumnIds": [
+          "bec8b0d8972743c6a3c53",
+          "acb0efc7a02f4a53b2281",
+          "c6627b14d1b944b3a3472",
+          "8944a61ad100483192a3f",
+          "fd82713123774450bea42",
+          "d5a3a221db254678852b7",
+          "2f566a85e2be4ac1b4950"
+        ],
+        "ui": {
+          "x": 647,
+          "y": 423,
+          "zIndex": 2,
+          "widthName": 72,
+          "widthComment": 324,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "4b278d7ce8f24124bdef7": {
+        "id": "4b278d7ce8f24124bdef7",
+        "name": "Categoria",
+        "comment": "Agrupación de productos (envases, botellas, prendas, piezas).",
+        "columnIds": [
+          "f4d88c1d0c39487e9c8f4",
+          "2ebf09b5a8ef4fffb2755",
+          "6df424bb06214e428a25f"
+        ],
+        "seqColumnIds": [
+          "f4d88c1d0c39487e9c8f4",
+          "2ebf09b5a8ef4fffb2755",
+          "6df424bb06214e428a25f"
+        ],
+        "ui": {
+          "x": 619,
+          "y": 1113,
+          "zIndex": 2,
+          "widthName": 80,
+          "widthComment": 386,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "337dbfc7ee3b4326b7a23": {
+        "id": "337dbfc7ee3b4326b7a23",
+        "name": "Producto",
+        "comment": "Producto fabricado en las líneas de producción.",
+        "columnIds": [
+          "aa3eea2cddda479c91bd8",
+          "2aa433a30cb7402fbc3ab",
+          "d054682e437648a3bfd52",
+          "3d31c1553f42446f8f9be",
+          "8975db3d299b411990ab9"
+        ],
+        "seqColumnIds": [
+          "aa3eea2cddda479c91bd8",
+          "2aa433a30cb7402fbc3ab",
+          "d054682e437648a3bfd52",
+          "3d31c1553f42446f8f9be",
+          "8975db3d299b411990ab9"
+        ],
+        "ui": {
+          "x": 1200,
+          "y": 1081,
+          "zIndex": 2,
+          "widthName": 72,
+          "widthComment": 299,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "9a82b4cd9a0f4830ac411": {
+        "id": "9a82b4cd9a0f4830ac411",
+        "name": "Lote",
+        "comment": "Conjunto de unidades de un producto fabricadas en una línea y fecha.",
+        "columnIds": [
+          "8809020b3a43498a9d11e",
+          "2b09a1836c2543ffa8110",
+          "fe1bf86b22a440c7abf82",
+          "24bf1b919c304eceb578a",
+          "33c625535b6e411493475",
+          "a32f2c8e31fd499b9a843",
+          "1da2fec35f944b8283844",
+          "fc9879797c5044558f774",
+          "bbcea2d516c249dc91ca9"
+        ],
+        "seqColumnIds": [
+          "8809020b3a43498a9d11e",
+          "2b09a1836c2543ffa8110",
+          "fe1bf86b22a440c7abf82",
+          "24bf1b919c304eceb578a",
+          "33c625535b6e411493475",
+          "a32f2c8e31fd499b9a843",
+          "1da2fec35f944b8283844",
+          "fc9879797c5044558f774",
+          "bbcea2d516c249dc91ca9"
+        ],
+        "ui": {
+          "x": 1772,
+          "y": 1016,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 429,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "0224f5208e044932b8788": {
+        "id": "0224f5208e044932b8788",
+        "name": "Etapa",
+        "comment": "Etapa del proceso productivo donde se inspecciona.",
+        "columnIds": [
+          "83b9550adbef4aa580848",
+          "c02409de36be4a10bc68c",
+          "fca8a395d4f040879a655",
+          "4a6df8da3a8d4e02818a6"
+        ],
+        "seqColumnIds": [
+          "83b9550adbef4aa580848",
+          "c02409de36be4a10bc68c",
+          "fca8a395d4f040879a655",
+          "4a6df8da3a8d4e02818a6"
+        ],
+        "ui": {
+          "x": 1780,
+          "y": 632,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 318,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "8265fa675bbe44fea096e": {
+        "id": "8265fa675bbe44fea096e",
+        "name": "CriterioCalidad",
+        "comment": "Catálogo de parámetros de calidad que se evalúan en cada etapa.",
+        "columnIds": [
+          "c97fe900c6b240f09990c",
+          "668789fc5ee64e07a3d44",
+          "8f92f9e55a37487ebd020",
+          "5de5360394bc44c5bf60b",
+          "ce08a34b080c4c29b9031",
+          "4ede4fa63ebe4ae8a643d"
+        ],
+        "seqColumnIds": [
+          "c97fe900c6b240f09990c",
+          "668789fc5ee64e07a3d44",
+          "8f92f9e55a37487ebd020",
+          "5de5360394bc44c5bf60b",
+          "ce08a34b080c4c29b9031",
+          "4ede4fa63ebe4ae8a643d"
+        ],
+        "ui": {
+          "x": 2349,
+          "y": 173,
+          "zIndex": 2,
+          "widthName": 128,
+          "widthComment": 398,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "a68afb717de3407190350": {
+        "id": "a68afb717de3407190350",
+        "name": "Inspeccion",
+        "comment": "Revisión de calidad de un lote realizada por un empleado.",
+        "columnIds": [
+          "97d3ee602d7d45f281c34",
+          "d7d97cd5b7724b2186374",
+          "25326f422ade40e4b4188",
+          "398e6c9c4be84c8b88656",
+          "60ff29d261d34ad692233",
+          "343ff2e7cc3146288cf89",
+          "bb9609ac23c5490785f82"
+        ],
+        "seqColumnIds": [
+          "97d3ee602d7d45f281c34",
+          "d7d97cd5b7724b2186374",
+          "25326f422ade40e4b4188",
+          "398e6c9c4be84c8b88656",
+          "60ff29d261d34ad692233",
+          "343ff2e7cc3146288cf89",
+          "bb9609ac23c5490785f82"
+        ],
+        "ui": {
+          "x": 2342,
+          "y": 456,
+          "zIndex": 2,
+          "widthName": 88,
+          "widthComment": 361,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "a47dc1f1cdaa41409b5f9": {
+        "id": "a47dc1f1cdaa41409b5f9",
+        "name": "ResultadoCriterio",
+        "comment": "Valor obtenido de cada criterio evaluado en una inspección.",
+        "columnIds": [
+          "da7df36c5deb4eb98e5ad",
+          "1ec5e62989af4abaa36c7",
+          "1ee046ab44254e039a452",
+          "e3e2775ff0af4306892ad",
+          "e152ec5eda5a427cb2142",
+          "73c4eb5b085c4d0e91f05",
+          "09fbde666111414480373",
+          "e0e5d79831c04d71bb190"
+        ],
+        "seqColumnIds": [
+          "da7df36c5deb4eb98e5ad",
+          "1ec5e62989af4abaa36c7",
+          "1ee046ab44254e039a452",
+          "e3e2775ff0af4306892ad",
+          "e152ec5eda5a427cb2142",
+          "73c4eb5b085c4d0e91f05",
+          "09fbde666111414480373",
+          "e0e5d79831c04d71bb190"
+        ],
+        "ui": {
+          "x": 2921,
+          "y": 217,
+          "zIndex": 2,
+          "widthName": 144,
+          "widthComment": 373,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "ed9e311f7d9d406ca7111": {
+        "id": "ed9e311f7d9d406ca7111",
+        "name": "TipoDefecto",
+        "comment": "Catálogo de defectos con su severidad.",
+        "columnIds": [
+          "517b3f053f3e4302ba9e3",
+          "e447c36426c243da9f3f4",
+          "c47be4c7c1e34cc6a5c98",
+          "71058cfaa2824bfba328a"
+        ],
+        "seqColumnIds": [
+          "517b3f053f3e4302ba9e3",
+          "e447c36426c243da9f3f4",
+          "c47be4c7c1e34cc6a5c98",
+          "71058cfaa2824bfba328a"
+        ],
+        "ui": {
+          "x": 2343,
+          "y": 771,
+          "zIndex": 2,
+          "widthName": 96,
+          "widthComment": 243,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "378e1c9dd24d49ef8813d": {
+        "id": "378e1c9dd24d49ef8813d",
+        "name": "DefectoInspeccion",
+        "comment": "Defecto encontrado en una inspección y su cantidad.",
+        "columnIds": [
+          "8a4b2548b0104819a0521",
+          "3a86ee44411643aebf0fe",
+          "80ebddc08d1c4fd3a960a",
+          "5d7e254d713a4d7699b9b",
+          "2b6107a5d1d04100981cd"
+        ],
+        "seqColumnIds": [
+          "8a4b2548b0104819a0521",
+          "3a86ee44411643aebf0fe",
+          "80ebddc08d1c4fd3a960a",
+          "5d7e254d713a4d7699b9b",
+          "2b6107a5d1d04100981cd"
+        ],
+        "ui": {
+          "x": 2919,
+          "y": 648,
+          "zIndex": 2,
+          "widthName": 144,
+          "widthComment": 324,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "2d1188c6a91c4a09baa7a": {
+        "id": "2d1188c6a91c4a09baa7a",
+        "name": "AccionCorrectiva",
+        "comment": "Medida tomada para corregir un defecto.",
+        "columnIds": [
+          "a7879057b5094d9d80c89",
+          "449c22be17bb49a5a0540",
+          "021b9130725f4e9c85d4a",
+          "8c0531195a894f2486efe",
+          "40edef5799534395a80a3",
+          "5681f125c4cd4c13a25a6",
+          "038fa1001617470aa1a37",
+          "ebeaf8ab781f4d3bb9cf7"
+        ],
+        "seqColumnIds": [
+          "a7879057b5094d9d80c89",
+          "449c22be17bb49a5a0540",
+          "021b9130725f4e9c85d4a",
+          "8c0531195a894f2486efe",
+          "40edef5799534395a80a3",
+          "5681f125c4cd4c13a25a6",
+          "038fa1001617470aa1a37",
+          "ebeaf8ab781f4d3bb9cf7"
+        ],
+        "ui": {
+          "x": 3477,
+          "y": 599,
+          "zIndex": 2,
+          "widthName": 136,
+          "widthComment": 249,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "5201f27d43b744d986e10": {
+        "id": "5201f27d43b744d986e10",
+        "name": "Cliente",
+        "comment": "Comprador de los productos terminados.",
+        "columnIds": [
+          "4fd77929ab04464c837b4",
+          "fb3749992d224655b2f7a",
+          "b1c6f40400464c86bf34d",
+          "a7bf68693fe7434197b79",
+          "ffec1a92f49c4b988cdcf",
+          "f16dd34ce01447beaef94",
+          "c21326e6113d4b3bb4846"
+        ],
+        "seqColumnIds": [
+          "4fd77929ab04464c837b4",
+          "fb3749992d224655b2f7a",
+          "b1c6f40400464c86bf34d",
+          "a7bf68693fe7434197b79",
+          "ffec1a92f49c4b988cdcf",
+          "f16dd34ce01447beaef94",
+          "c21326e6113d4b3bb4846"
+        ],
+        "ui": {
+          "x": 1781,
+          "y": 1422,
+          "zIndex": 2,
+          "widthName": 64,
+          "widthComment": 243,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "90eddd68be944c6889708": {
+        "id": "90eddd68be944c6889708",
+        "name": "Despacho",
+        "comment": "Envío de un lote aprobado a un cliente.",
+        "columnIds": [
+          "0fb05b67f3f34a26a0a75",
+          "9a30587be42b4116bdfef",
+          "5458897810134513b447e",
+          "a6b7009e93ab474588d4d",
+          "27aa37ccb61e41178a536",
+          "bac253db06fa4b00ba935",
+          "b15097b0c8944ab0ba1df"
+        ],
+        "seqColumnIds": [
+          "0fb05b67f3f34a26a0a75",
+          "9a30587be42b4116bdfef",
+          "5458897810134513b447e",
+          "a6b7009e93ab474588d4d",
+          "27aa37ccb61e41178a536",
+          "bac253db06fa4b00ba935",
+          "b15097b0c8944ab0ba1df"
+        ],
+        "ui": {
+          "x": 2335,
+          "y": 1422,
+          "zIndex": 2,
+          "widthName": 72,
+          "widthComment": 249,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "793bd7d3ebb14603be2c2": {
+        "id": "793bd7d3ebb14603be2c2",
+        "name": "Reclamo",
+        "comment": "Queja de un cliente sobre un despacho.",
+        "columnIds": [
+          "beb6fe2b858f45338b892",
+          "6c74fd751b13409b9c088",
+          "7c5c549447d3430daf4be",
+          "49f569bbeca6494798d06",
+          "6cc764ce51084c3a82a73",
+          "6af64699c82840d7ab794",
+          "126bc47209b7490883f3e"
+        ],
+        "seqColumnIds": [
+          "beb6fe2b858f45338b892",
+          "6c74fd751b13409b9c088",
+          "7c5c549447d3430daf4be",
+          "49f569bbeca6494798d06",
+          "6cc764ce51084c3a82a73",
+          "6af64699c82840d7ab794",
+          "126bc47209b7490883f3e"
+        ],
+        "ui": {
+          "x": 2931,
+          "y": 1422,
+          "zIndex": 2,
+          "widthName": 64,
+          "widthComment": 243,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "b2f00ec1211c48579fdf0": {
+        "id": "b2f00ec1211c48579fdf0",
+        "name": "HistorialEstadoLote",
+        "comment": "Registro de auditoría de cada cambio de estado de un lote (lo llena un trigger).",
+        "columnIds": [
+          "9ca6864ae15a4a2399172",
+          "96098a1c1d8844348d0b2",
+          "f35b14aa4599404387a10",
+          "82957f6c10ee47d5be315",
+          "3c84b338cb5c4d039b328",
+          "b4286f9886b840bc9617f",
+          "9c0eb552e51d450ab7c73"
+        ],
+        "seqColumnIds": [
+          "9ca6864ae15a4a2399172",
+          "96098a1c1d8844348d0b2",
+          "f35b14aa4599404387a10",
+          "82957f6c10ee47d5be315",
+          "3c84b338cb5c4d039b328",
+          "b4286f9886b840bc9617f",
+          "9c0eb552e51d450ab7c73"
+        ],
+        "ui": {
+          "x": 2332,
+          "y": 1048,
+          "zIndex": 2,
+          "widthName": 160,
+          "widthComment": 504,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "61f35c5467c54b2e9199c": {
+        "id": "61f35c5467c54b2e9199c",
+        "tableId": "2ed6e3c8fb544dfa92c66",
+        "name": "idEmpresa",
+        "comment": "Identificador único de la empresa.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 71,
+          "widthComment": 218,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "2efa620583b149f4a3551": {
+        "id": "2efa620583b149f4a3551",
+        "tableId": "2ed6e3c8fb544dfa92c66",
+        "name": "razonSocial",
+        "comment": "Nombre legal de la empresa.",
+        "dataType": "VARCHAR(150)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 85,
+          "widthComment": 175,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "18978ed2b4d3409aa2fdc": {
+        "id": "18978ed2b4d3409aa2fdc",
+        "tableId": "2ed6e3c8fb544dfa92c66",
+        "name": "rucEmpresa",
+        "comment": "Número de RUC de 11 dígitos que identifica a la empresa.",
+        "dataType": "CHAR(11)",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 78,
+          "widthComment": 355,
+          "widthDataType": 64,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "9df97fcc827147f6b3125": {
+        "id": "9df97fcc827147f6b3125",
+        "tableId": "2ed6e3c8fb544dfa92c66",
+        "name": "telefonoEmpresa",
+        "comment": "Número de teléfono de contacto.",
+        "dataType": "VARCHAR(15)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 113,
+          "widthComment": 200,
+          "widthDataType": 85,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "cf44d2d1d61e4b8695a20": {
+        "id": "cf44d2d1d61e4b8695a20",
+        "tableId": "2ed6e3c8fb544dfa92c66",
+        "name": "correoEmpresa",
+        "comment": "Correo electrónico de contacto.",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 99,
+          "widthComment": 200,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "7b8ecb3b506a4311b19fd": {
+        "id": "7b8ecb3b506a4311b19fd",
+        "tableId": "2ed6e3c8fb544dfa92c66",
+        "name": "direccionEmpresa",
+        "comment": "Dirección fiscal de la empresa.",
+        "dataType": "VARCHAR(200)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 120,
+          "widthComment": 200,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "d1e6ad738e464539b24e0": {
+        "id": "d1e6ad738e464539b24e0",
+        "tableId": "2ed6e3c8fb544dfa92c66",
+        "name": "fechaRegistro",
+        "comment": "Fecha en que la empresa se registró en el sistema.",
+        "dataType": "DATE",
+        "default": "CAST(GETDATE() AS DATE)",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 99,
+          "widthComment": 318,
+          "widthDataType": 60,
+          "widthDefault": 169
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "52294cd76c734cd08c185": {
+        "id": "52294cd76c734cd08c185",
+        "tableId": "ba0aec259ded42a4a0b42",
+        "name": "idPlanta",
+        "comment": "Identificador único de la planta.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 64,
+          "widthComment": 212,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "1c4f846b218c41f48eba5": {
+        "id": "1c4f846b218c41f48eba5",
+        "tableId": "ba0aec259ded42a4a0b42",
+        "name": "idEmpresa",
+        "comment": "Empresa a la que pertenece la planta.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 71,
+          "widthComment": 237,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "846631e2921a4d23b714f": {
+        "id": "846631e2921a4d23b714f",
+        "tableId": "ba0aec259ded42a4a0b42",
+        "name": "nombrePlanta",
+        "comment": "Nombre o denominación de la planta.",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 92,
+          "widthComment": 225,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "36db84c555904ac096448": {
+        "id": "36db84c555904ac096448",
+        "tableId": "ba0aec259ded42a4a0b42",
+        "name": "direccionPlanta",
+        "comment": "Dirección donde se ubica la planta.",
+        "dataType": "VARCHAR(200)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 113,
+          "widthComment": 225,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "acad337ae3b1422f92810": {
+        "id": "acad337ae3b1422f92810",
+        "tableId": "ba0aec259ded42a4a0b42",
+        "name": "estadoPlanta",
+        "comment": "Activa o Inactiva.",
+        "dataType": "VARCHAR(10)",
+        "default": "'Activa'",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 92,
+          "widthComment": 119,
+          "widthDataType": 85,
+          "widthDefault": 64
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "271e4e732f1e4344986bc": {
+        "id": "271e4e732f1e4344986bc",
+        "tableId": "fb6b5bda83a44664a9e91",
+        "name": "idLineaProduccion",
+        "comment": "Identificador único de la línea de producción.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 127,
+          "widthComment": 293,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "60629f32f74e47ac8e7cb": {
+        "id": "60629f32f74e47ac8e7cb",
+        "tableId": "fb6b5bda83a44664a9e91",
+        "name": "idPlanta",
+        "comment": "Planta a la que pertenece la línea.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 64,
+          "widthComment": 225,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "e2ca57b30a4e42feb8574": {
+        "id": "e2ca57b30a4e42feb8574",
+        "tableId": "fb6b5bda83a44664a9e91",
+        "name": "nombreLinea",
+        "comment": "Nombre de la línea de producción.",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 85,
+          "widthComment": 212,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "1094d5668a264c909bd49": {
+        "id": "1094d5668a264c909bd49",
+        "tableId": "fb6b5bda83a44664a9e91",
+        "name": "estadoLinea",
+        "comment": "Activa o Inactiva.",
+        "dataType": "VARCHAR(10)",
+        "default": "'Activa'",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 85,
+          "widthComment": 119,
+          "widthDataType": 85,
+          "widthDefault": 64
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "8e17f95b8dd64053a84e0": {
+        "id": "8e17f95b8dd64053a84e0",
+        "tableId": "41bf9f68f87b4834b47fa",
+        "name": "idRol",
+        "comment": "Identificador único del rol.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 181,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "604d9a2516324389a8d6f": {
+        "id": "604d9a2516324389a8d6f",
+        "tableId": "41bf9f68f87b4834b47fa",
+        "name": "nombreRol",
+        "comment": "Nombre del rol.",
+        "dataType": "VARCHAR(50)",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 71,
+          "widthComment": 101,
+          "widthDataType": 85,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "9e8f5edf63d742b28a0e7": {
+        "id": "9e8f5edf63d742b28a0e7",
+        "tableId": "41bf9f68f87b4834b47fa",
+        "name": "descripcionRol",
+        "comment": "Funciones que puede realizar el rol.",
+        "dataType": "VARCHAR(200)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 106,
+          "widthComment": 231,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "bec8b0d8972743c6a3c53": {
+        "id": "bec8b0d8972743c6a3c53",
+        "tableId": "3890e8548f0e467a94134",
+        "name": "idEmpleado",
+        "comment": "Identificador único del empleado.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 78,
+          "widthComment": 212,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "acb0efc7a02f4a53b2281": {
+        "id": "acb0efc7a02f4a53b2281",
+        "tableId": "3890e8548f0e467a94134",
+        "name": "idRol",
+        "comment": "Rol asignado al empleado.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 163,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "c6627b14d1b944b3a3472": {
+        "id": "c6627b14d1b944b3a3472",
+        "tableId": "3890e8548f0e467a94134",
+        "name": "nombresEmpleado",
+        "comment": "Nombres del empleado.",
+        "dataType": "VARCHAR(80)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 113,
+          "widthComment": 138,
+          "widthDataType": 85,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "8944a61ad100483192a3f": {
+        "id": "8944a61ad100483192a3f",
+        "tableId": "3890e8548f0e467a94134",
+        "name": "apellidosEmpleado",
+        "comment": "Apellidos del empleado.",
+        "dataType": "VARCHAR(80)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 127,
+          "widthComment": 150,
+          "widthDataType": 85,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "fd82713123774450bea42": {
+        "id": "fd82713123774450bea42",
+        "tableId": "3890e8548f0e467a94134",
+        "name": "dniEmpleado",
+        "comment": "Número de DNI de 8 dígitos.",
+        "dataType": "CHAR(8)",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 85,
+          "widthComment": 175,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "d5a3a221db254678852b7": {
+        "id": "d5a3a221db254678852b7",
+        "tableId": "3890e8548f0e467a94134",
+        "name": "correoEmpleado",
+        "comment": "Correo electrónico del empleado.",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 106,
+          "widthComment": 206,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "2f566a85e2be4ac1b4950": {
+        "id": "2f566a85e2be4ac1b4950",
+        "tableId": "3890e8548f0e467a94134",
+        "name": "telefonoEmpleado",
+        "comment": "Número de teléfono del empleado.",
+        "dataType": "VARCHAR(15)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 120,
+          "widthComment": 206,
+          "widthDataType": 85,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "f4d88c1d0c39487e9c8f4": {
+        "id": "f4d88c1d0c39487e9c8f4",
+        "tableId": "4b278d7ce8f24124bdef7",
+        "name": "idCategoria",
+        "comment": "Identificador único de la categoría.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 85,
+          "widthComment": 231,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "2ebf09b5a8ef4fffb2755": {
+        "id": "2ebf09b5a8ef4fffb2755",
+        "tableId": "4b278d7ce8f24124bdef7",
+        "name": "nombreCategoria",
+        "comment": "Nombre de la categoría.",
+        "dataType": "VARCHAR(80)",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 113,
+          "widthComment": 150,
+          "widthDataType": 85,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "6df424bb06214e428a25f": {
+        "id": "6df424bb06214e428a25f",
+        "tableId": "4b278d7ce8f24124bdef7",
+        "name": "descripcionCategoria",
+        "comment": "Descripción de la categoría.",
+        "dataType": "VARCHAR(200)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 148,
+          "widthComment": 181,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "aa3eea2cddda479c91bd8": {
+        "id": "aa3eea2cddda479c91bd8",
+        "tableId": "337dbfc7ee3b4326b7a23",
+        "name": "idProducto",
+        "comment": "Identificador único del producto.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 78,
+          "widthComment": 212,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "2aa433a30cb7402fbc3ab": {
+        "id": "2aa433a30cb7402fbc3ab",
+        "tableId": "337dbfc7ee3b4326b7a23",
+        "name": "idCategoria",
+        "comment": "Categoría a la que pertenece el producto.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 85,
+          "widthComment": 262,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "d054682e437648a3bfd52": {
+        "id": "d054682e437648a3bfd52",
+        "tableId": "337dbfc7ee3b4326b7a23",
+        "name": "codigoProducto",
+        "comment": "Código interno (SKU) del producto.",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 106,
+          "widthComment": 218,
+          "widthDataType": 85,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "3d31c1553f42446f8f9be": {
+        "id": "3d31c1553f42446f8f9be",
+        "tableId": "337dbfc7ee3b4326b7a23",
+        "name": "nombreProducto",
+        "comment": "Nombre del producto.",
+        "dataType": "VARCHAR(120)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 106,
+          "widthComment": 132,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "8975db3d299b411990ab9": {
+        "id": "8975db3d299b411990ab9",
+        "tableId": "337dbfc7ee3b4326b7a23",
+        "name": "descripcionProducto",
+        "comment": "Características del producto.",
+        "dataType": "VARCHAR(250)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 141,
+          "widthComment": 187,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "8809020b3a43498a9d11e": {
+        "id": "8809020b3a43498a9d11e",
+        "tableId": "9a82b4cd9a0f4830ac411",
+        "name": "idLote",
+        "comment": "Identificador único del lote.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 187,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "2b09a1836c2543ffa8110": {
+        "id": "2b09a1836c2543ffa8110",
+        "tableId": "9a82b4cd9a0f4830ac411",
+        "name": "idProducto",
+        "comment": "Producto fabricado en el lote.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 78,
+          "widthComment": 194,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "fe1bf86b22a440c7abf82": {
+        "id": "fe1bf86b22a440c7abf82",
+        "tableId": "9a82b4cd9a0f4830ac411",
+        "name": "idLineaProduccion",
+        "comment": "Línea donde se fabricó el lote.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 127,
+          "widthComment": 200,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "24bf1b919c304eceb578a": {
+        "id": "24bf1b919c304eceb578a",
+        "tableId": "9a82b4cd9a0f4830ac411",
+        "name": "codigoLote",
+        "comment": "Código de trazabilidad del lote.",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 78,
+          "widthComment": 206,
+          "widthDataType": 85,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "33c625535b6e411493475": {
+        "id": "33c625535b6e411493475",
+        "tableId": "9a82b4cd9a0f4830ac411",
+        "name": "cantidadUnidades",
+        "comment": "Unidades producidas (mayor a 0).",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 120,
+          "widthComment": 206,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "a32f2c8e31fd499b9a843": {
+        "id": "a32f2c8e31fd499b9a843",
+        "tableId": "9a82b4cd9a0f4830ac411",
+        "name": "fechaFabricacion",
+        "comment": "Fecha de fabricación del lote.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 120,
+          "widthComment": 194,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "1da2fec35f944b8283844": {
+        "id": "1da2fec35f944b8283844",
+        "tableId": "9a82b4cd9a0f4830ac411",
+        "name": "estadoLote",
+        "comment": "Pendiente, Aprobado o Rechazado.",
+        "dataType": "VARCHAR(10)",
+        "default": "'Pendiente'",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 78,
+          "widthComment": 206,
+          "widthDataType": 85,
+          "widthDefault": 85
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "fc9879797c5044558f774": {
+        "id": "fc9879797c5044558f774",
+        "tableId": "9a82b4cd9a0f4830ac411",
+        "name": "supervisorDecision",
+        "comment": "Nombre del supervisor que aprobó o rechazó el lote.",
+        "dataType": "VARCHAR(160)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 134,
+          "widthComment": 324,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "bbcea2d516c249dc91ca9": {
+        "id": "bbcea2d516c249dc91ca9",
+        "tableId": "9a82b4cd9a0f4830ac411",
+        "name": "fechaDecision",
+        "comment": "Fecha y hora de la decisión sobre el lote.",
+        "dataType": "DATETIME2(0)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 99,
+          "widthComment": 268,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "83b9550adbef4aa580848": {
+        "id": "83b9550adbef4aa580848",
+        "tableId": "0224f5208e044932b8788",
+        "name": "idEtapa",
+        "comment": "Identificador único de la etapa.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 206,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "c02409de36be4a10bc68c": {
+        "id": "c02409de36be4a10bc68c",
+        "tableId": "0224f5208e044932b8788",
+        "name": "nombreEtapa",
+        "comment": "Nombre de la etapa (materia prima, en proceso, producto terminado).",
+        "dataType": "VARCHAR(60)",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 85,
+          "widthComment": 423,
+          "widthDataType": 85,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "fca8a395d4f040879a655": {
+        "id": "fca8a395d4f040879a655",
+        "tableId": "0224f5208e044932b8788",
+        "name": "numeroOrden",
+        "comment": "Posición de la etapa dentro del proceso.",
+        "dataType": "TINYINT",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 85,
+          "widthComment": 256,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "4a6df8da3a8d4e02818a6": {
+        "id": "4a6df8da3a8d4e02818a6",
+        "tableId": "0224f5208e044932b8788",
+        "name": "descripcionEtapa",
+        "comment": "Descripción de lo que se controla en la etapa.",
+        "dataType": "VARCHAR(200)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 120,
+          "widthComment": 293,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "c97fe900c6b240f09990c": {
+        "id": "c97fe900c6b240f09990c",
+        "tableId": "8265fa675bbe44fea096e",
+        "name": "idCriterioCalidad",
+        "comment": "Identificador único del criterio.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 127,
+          "widthComment": 212,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "668789fc5ee64e07a3d44": {
+        "id": "668789fc5ee64e07a3d44",
+        "tableId": "8265fa675bbe44fea096e",
+        "name": "idEtapa",
+        "comment": "Etapa en la que se evalúa el criterio.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 243,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "8f92f9e55a37487ebd020": {
+        "id": "8f92f9e55a37487ebd020",
+        "tableId": "8265fa675bbe44fea096e",
+        "name": "nombreCriterio",
+        "comment": "Nombre del criterio (peso, espesor, color).",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 106,
+          "widthComment": 274,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "5de5360394bc44c5bf60b": {
+        "id": "5de5360394bc44c5bf60b",
+        "tableId": "8265fa675bbe44fea096e",
+        "name": "tipoEvaluacion",
+        "comment": "Cuantitativo (se mide) o Cualitativo (se observa).",
+        "dataType": "VARCHAR(12)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 106,
+          "widthComment": 318,
+          "widthDataType": 85,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "ce08a34b080c4c29b9031": {
+        "id": "ce08a34b080c4c29b9031",
+        "tableId": "8265fa675bbe44fea096e",
+        "name": "unidadMedida",
+        "comment": "Unidad de medida (g, mm, cm), solo cuantitativo.",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 92,
+          "widthComment": 305,
+          "widthDataType": 85,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "4ede4fa63ebe4ae8a643d": {
+        "id": "4ede4fa63ebe4ae8a643d",
+        "tableId": "8265fa675bbe44fea096e",
+        "name": "condicionAceptacion",
+        "comment": "Regla general que define cuándo el criterio se cumple.",
+        "dataType": "VARCHAR(200)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 141,
+          "widthComment": 342,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "97d3ee602d7d45f281c34": {
+        "id": "97d3ee602d7d45f281c34",
+        "tableId": "a68afb717de3407190350",
+        "name": "idInspeccion",
+        "comment": "Identificador único de la inspección.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 92,
+          "widthComment": 237,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "d7d97cd5b7724b2186374": {
+        "id": "d7d97cd5b7724b2186374",
+        "tableId": "a68afb717de3407190350",
+        "name": "idLote",
+        "comment": "Lote inspeccionado.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 125,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "25326f422ade40e4b4188": {
+        "id": "25326f422ade40e4b4188",
+        "tableId": "a68afb717de3407190350",
+        "name": "idEmpleado",
+        "comment": "Empleado responsable de la inspección.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 78,
+          "widthComment": 243,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "398e6c9c4be84c8b88656": {
+        "id": "398e6c9c4be84c8b88656",
+        "tableId": "a68afb717de3407190350",
+        "name": "fechaInspeccion",
+        "comment": "Fecha y hora de la inspección.",
+        "dataType": "DATETIME2(0)",
+        "default": "SYSDATETIME()",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 113,
+          "widthComment": 194,
+          "widthDataType": 92,
+          "widthDefault": 99
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "60ff29d261d34ad692233": {
+        "id": "60ff29d261d34ad692233",
+        "tableId": "a68afb717de3407190350",
+        "name": "cantidadMuestra",
+        "comment": "Unidades inspeccionadas (mayor a 0).",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 113,
+          "widthComment": 231,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "343ff2e7cc3146288cf89": {
+        "id": "343ff2e7cc3146288cf89",
+        "tableId": "a68afb717de3407190350",
+        "name": "resultadoInspeccion",
+        "comment": "Conforme, No conforme u Observado.",
+        "dataType": "VARCHAR(12)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 141,
+          "widthComment": 218,
+          "widthDataType": 85,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "bb9609ac23c5490785f82": {
+        "id": "bb9609ac23c5490785f82",
+        "tableId": "a68afb717de3407190350",
+        "name": "observacionInspeccion",
+        "comment": "Comentarios del inspector.",
+        "dataType": "VARCHAR(300)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 155,
+          "widthComment": 169,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "da7df36c5deb4eb98e5ad": {
+        "id": "da7df36c5deb4eb98e5ad",
+        "tableId": "a47dc1f1cdaa41409b5f9",
+        "name": "idResultadoCriterio",
+        "comment": "Identificador único del resultado.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 141,
+          "widthComment": 218,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "1ec5e62989af4abaa36c7": {
+        "id": "1ec5e62989af4abaa36c7",
+        "tableId": "a47dc1f1cdaa41409b5f9",
+        "name": "idInspeccion",
+        "comment": "Inspección a la que pertenece el resultado.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 92,
+          "widthComment": 274,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "1ee046ab44254e039a452": {
+        "id": "1ee046ab44254e039a452",
+        "tableId": "a47dc1f1cdaa41409b5f9",
+        "name": "idCriterioCalidad",
+        "comment": "Criterio evaluado.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 127,
+          "widthComment": 119,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "e3e2775ff0af4306892ad": {
+        "id": "e3e2775ff0af4306892ad",
+        "tableId": "a47dc1f1cdaa41409b5f9",
+        "name": "valorMinimoEsperado",
+        "comment": "Límite inferior de la especificación del producto aplicada en la medición.",
+        "dataType": "DECIMAL(10,2)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 141,
+          "widthComment": 466,
+          "widthDataType": 99,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "e152ec5eda5a427cb2142": {
+        "id": "e152ec5eda5a427cb2142",
+        "tableId": "a47dc1f1cdaa41409b5f9",
+        "name": "valorMaximoEsperado",
+        "comment": "Límite superior de la especificación del producto aplicada en la medición.",
+        "dataType": "DECIMAL(10,2)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 141,
+          "widthComment": 466,
+          "widthDataType": 99,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "73c4eb5b085c4d0e91f05": {
+        "id": "73c4eb5b085c4d0e91f05",
+        "tableId": "a47dc1f1cdaa41409b5f9",
+        "name": "valorMedido",
+        "comment": "Valor numérico medido (criterio cuantitativo).",
+        "dataType": "DECIMAL(10,2)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 85,
+          "widthComment": 293,
+          "widthDataType": 99,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "09fbde666111414480373": {
+        "id": "09fbde666111414480373",
+        "tableId": "a47dc1f1cdaa41409b5f9",
+        "name": "valorObservado",
+        "comment": "Descripción observada (criterio cualitativo).",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 106,
+          "widthComment": 287,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "e0e5d79831c04d71bb190": {
+        "id": "e0e5d79831c04d71bb190",
+        "tableId": "a47dc1f1cdaa41409b5f9",
+        "name": "cumpleCriterio",
+        "comment": "1 si cumple la condición de aceptación, 0 si no.",
+        "dataType": "BIT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 106,
+          "widthComment": 305,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "517b3f053f3e4302ba9e3": {
+        "id": "517b3f053f3e4302ba9e3",
+        "tableId": "ed9e311f7d9d406ca7111",
+        "name": "idTipoDefecto",
+        "comment": "Identificador único del tipo de defecto.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 99,
+          "widthComment": 256,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "e447c36426c243da9f3f4": {
+        "id": "e447c36426c243da9f3f4",
+        "tableId": "ed9e311f7d9d406ca7111",
+        "name": "nombreDefecto",
+        "comment": "Nombre corto del defecto.",
+        "dataType": "VARCHAR(80)",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 99,
+          "widthComment": 163,
+          "widthDataType": 85,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "c47be4c7c1e34cc6a5c98": {
+        "id": "c47be4c7c1e34cc6a5c98",
+        "tableId": "ed9e311f7d9d406ca7111",
+        "name": "descripcionDefecto",
+        "comment": "Descripción del defecto.",
+        "dataType": "VARCHAR(200)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 134,
+          "widthComment": 156,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "71058cfaa2824bfba328a": {
+        "id": "71058cfaa2824bfba328a",
+        "tableId": "ed9e311f7d9d406ca7111",
+        "name": "severidadDefecto",
+        "comment": "Crítico, Grave o Leve.",
+        "dataType": "VARCHAR(10)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 120,
+          "widthComment": 144,
+          "widthDataType": 85,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "8a4b2548b0104819a0521": {
+        "id": "8a4b2548b0104819a0521",
+        "tableId": "378e1c9dd24d49ef8813d",
+        "name": "idDefectoInspeccion",
+        "comment": "Identificador único del defecto registrado.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 141,
+          "widthComment": 274,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "3a86ee44411643aebf0fe": {
+        "id": "3a86ee44411643aebf0fe",
+        "tableId": "378e1c9dd24d49ef8813d",
+        "name": "idInspeccion",
+        "comment": "Inspección en la que se detectó.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 92,
+          "widthComment": 206,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "80ebddc08d1c4fd3a960a": {
+        "id": "80ebddc08d1c4fd3a960a",
+        "tableId": "378e1c9dd24d49ef8813d",
+        "name": "idTipoDefecto",
+        "comment": "Tipo de defecto detectado.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 99,
+          "widthComment": 169,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "5d7e254d713a4d7699b9b": {
+        "id": "5d7e254d713a4d7699b9b",
+        "tableId": "378e1c9dd24d49ef8813d",
+        "name": "cantidadAfectada",
+        "comment": "Unidades afectadas (mayor a 0).",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 120,
+          "widthComment": 200,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "2b6107a5d1d04100981cd": {
+        "id": "2b6107a5d1d04100981cd",
+        "tableId": "378e1c9dd24d49ef8813d",
+        "name": "observacionDefecto",
+        "comment": "Detalle u observaciones del defecto.",
+        "dataType": "VARCHAR(300)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 134,
+          "widthComment": 231,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "a7879057b5094d9d80c89": {
+        "id": "a7879057b5094d9d80c89",
+        "tableId": "2d1188c6a91c4a09baa7a",
+        "name": "idAccionCorrectiva",
+        "comment": "Identificador único de la acción correctiva.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 134,
+          "widthComment": 280,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "449c22be17bb49a5a0540": {
+        "id": "449c22be17bb49a5a0540",
+        "tableId": "2d1188c6a91c4a09baa7a",
+        "name": "idDefectoInspeccion",
+        "comment": "Defecto que origina la acción.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 141,
+          "widthComment": 194,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "021b9130725f4e9c85d4a": {
+        "id": "021b9130725f4e9c85d4a",
+        "tableId": "2d1188c6a91c4a09baa7a",
+        "name": "responsableAccion",
+        "comment": "Nombre del responsable de ejecutar la acción.",
+        "dataType": "VARCHAR(160)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 127,
+          "widthComment": 287,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "8c0531195a894f2486efe": {
+        "id": "8c0531195a894f2486efe",
+        "tableId": "2d1188c6a91c4a09baa7a",
+        "name": "descripcionAccion",
+        "comment": "Medida propuesta.",
+        "dataType": "VARCHAR(300)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 127,
+          "widthComment": 113,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "40edef5799534395a80a3": {
+        "id": "40edef5799534395a80a3",
+        "tableId": "2d1188c6a91c4a09baa7a",
+        "name": "fechaInicio",
+        "comment": "Fecha de inicio de la acción.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 85,
+          "widthComment": 187,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "5681f125c4cd4c13a25a6": {
+        "id": "5681f125c4cd4c13a25a6",
+        "tableId": "2d1188c6a91c4a09baa7a",
+        "name": "fechaLimite",
+        "comment": "Fecha comprometida de seguimiento.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 85,
+          "widthComment": 218,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "038fa1001617470aa1a37": {
+        "id": "038fa1001617470aa1a37",
+        "tableId": "2d1188c6a91c4a09baa7a",
+        "name": "fechaCierre",
+        "comment": "Fecha real de cierre.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 85,
+          "widthComment": 138,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "ebeaf8ab781f4d3bb9cf7": {
+        "id": "ebeaf8ab781f4d3bb9cf7",
+        "tableId": "2d1188c6a91c4a09baa7a",
+        "name": "estadoAccion",
+        "comment": "Pendiente, En proceso o Cerrada.",
+        "dataType": "VARCHAR(10)",
+        "default": "'Pendiente'",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 92,
+          "widthComment": 206,
+          "widthDataType": 85,
+          "widthDefault": 85
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "4fd77929ab04464c837b4": {
+        "id": "4fd77929ab04464c837b4",
+        "tableId": "5201f27d43b744d986e10",
+        "name": "idCliente",
+        "comment": "Identificador único del cliente.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 71,
+          "widthComment": 206,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "fb3749992d224655b2f7a": {
+        "id": "fb3749992d224655b2f7a",
+        "tableId": "5201f27d43b744d986e10",
+        "name": "tipoDocumento",
+        "comment": "DNI, RUC o CE.",
+        "dataType": "VARCHAR(3)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 99,
+          "widthComment": 94,
+          "widthDataType": 78,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "b1c6f40400464c86bf34d": {
+        "id": "b1c6f40400464c86bf34d",
+        "tableId": "5201f27d43b744d986e10",
+        "name": "numeroDocumento",
+        "comment": "Número del documento de identidad.",
+        "dataType": "VARCHAR(12)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 113,
+          "widthComment": 218,
+          "widthDataType": 85,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "a7bf68693fe7434197b79": {
+        "id": "a7bf68693fe7434197b79",
+        "tableId": "5201f27d43b744d986e10",
+        "name": "nombreCliente",
+        "comment": "Nombre o razón social del cliente.",
+        "dataType": "VARCHAR(150)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 99,
+          "widthComment": 218,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "ffec1a92f49c4b988cdcf": {
+        "id": "ffec1a92f49c4b988cdcf",
+        "tableId": "5201f27d43b744d986e10",
+        "name": "telefonoCliente",
+        "comment": "Teléfono del cliente.",
+        "dataType": "VARCHAR(15)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 113,
+          "widthComment": 138,
+          "widthDataType": 85,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "f16dd34ce01447beaef94": {
+        "id": "f16dd34ce01447beaef94",
+        "tableId": "5201f27d43b744d986e10",
+        "name": "correoCliente",
+        "comment": "Correo electrónico del cliente.",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 99,
+          "widthComment": 200,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "c21326e6113d4b3bb4846": {
+        "id": "c21326e6113d4b3bb4846",
+        "tableId": "5201f27d43b744d986e10",
+        "name": "direccionCliente",
+        "comment": "Dirección de entrega del cliente.",
+        "dataType": "VARCHAR(200)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 120,
+          "widthComment": 212,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "0fb05b67f3f34a26a0a75": {
+        "id": "0fb05b67f3f34a26a0a75",
+        "tableId": "90eddd68be944c6889708",
+        "name": "idDespacho",
+        "comment": "Identificador único del despacho.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 78,
+          "widthComment": 212,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "9a30587be42b4116bdfef": {
+        "id": "9a30587be42b4116bdfef",
+        "tableId": "90eddd68be944c6889708",
+        "name": "idLote",
+        "comment": "Lote despachado.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 107,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "5458897810134513b447e": {
+        "id": "5458897810134513b447e",
+        "tableId": "90eddd68be944c6889708",
+        "name": "idCliente",
+        "comment": "Cliente destinatario.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 71,
+          "widthComment": 138,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "a6b7009e93ab474588d4d": {
+        "id": "a6b7009e93ab474588d4d",
+        "tableId": "90eddd68be944c6889708",
+        "name": "codigoDespacho",
+        "comment": "Código de guía del despacho.",
+        "dataType": "VARCHAR(20)",
+        "default": "",
+        "options": 12,
+        "ui": {
+          "keys": 0,
+          "widthName": 106,
+          "widthComment": 181,
+          "widthDataType": 85,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "27aa37ccb61e41178a536": {
+        "id": "27aa37ccb61e41178a536",
+        "tableId": "90eddd68be944c6889708",
+        "name": "cantidadDespachada",
+        "comment": "Unidades enviadas (mayor a 0).",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 134,
+          "widthComment": 194,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "bac253db06fa4b00ba935": {
+        "id": "bac253db06fa4b00ba935",
+        "tableId": "90eddd68be944c6889708",
+        "name": "fechaDespacho",
+        "comment": "Fecha de envío.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 99,
+          "widthComment": 101,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "b15097b0c8944ab0ba1df": {
+        "id": "b15097b0c8944ab0ba1df",
+        "tableId": "90eddd68be944c6889708",
+        "name": "estadoDespacho",
+        "comment": "Programado, Enviado o Entregado.",
+        "dataType": "VARCHAR(10)",
+        "default": "'Programado'",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 106,
+          "widthComment": 206,
+          "widthDataType": 85,
+          "widthDefault": 92
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "beb6fe2b858f45338b892": {
+        "id": "beb6fe2b858f45338b892",
+        "tableId": "793bd7d3ebb14603be2c2",
+        "name": "idReclamo",
+        "comment": "Identificador único del reclamo.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 71,
+          "widthComment": 206,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "6c74fd751b13409b9c088": {
+        "id": "6c74fd751b13409b9c088",
+        "tableId": "793bd7d3ebb14603be2c2",
+        "name": "idDespacho",
+        "comment": "Despacho que origina el reclamo.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 78,
+          "widthComment": 206,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "7c5c549447d3430daf4be": {
+        "id": "7c5c549447d3430daf4be",
+        "tableId": "793bd7d3ebb14603be2c2",
+        "name": "fechaReclamo",
+        "comment": "Fecha en que se registró el reclamo.",
+        "dataType": "DATE",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 92,
+          "widthComment": 231,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "49f569bbeca6494798d06": {
+        "id": "49f569bbeca6494798d06",
+        "tableId": "793bd7d3ebb14603be2c2",
+        "name": "motivoReclamo",
+        "comment": "Motivo principal del reclamo.",
+        "dataType": "VARCHAR(100)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 99,
+          "widthComment": 187,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "6cc764ce51084c3a82a73": {
+        "id": "6cc764ce51084c3a82a73",
+        "tableId": "793bd7d3ebb14603be2c2",
+        "name": "detalleReclamo",
+        "comment": "Descripción detallada del reclamo.",
+        "dataType": "VARCHAR(500)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 106,
+          "widthComment": 218,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "6af64699c82840d7ab794": {
+        "id": "6af64699c82840d7ab794",
+        "tableId": "793bd7d3ebb14603be2c2",
+        "name": "estadoReclamo",
+        "comment": "Abierto, En atención o Cerrado.",
+        "dataType": "VARCHAR(12)",
+        "default": "'Abierto'",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 99,
+          "widthComment": 200,
+          "widthDataType": 85,
+          "widthDefault": 71
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "126bc47209b7490883f3e": {
+        "id": "126bc47209b7490883f3e",
+        "tableId": "793bd7d3ebb14603be2c2",
+        "name": "respuestaReclamo",
+        "comment": "Respuesta brindada al cliente.",
+        "dataType": "VARCHAR(500)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 120,
+          "widthComment": 194,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "9ca6864ae15a4a2399172": {
+        "id": "9ca6864ae15a4a2399172",
+        "tableId": "b2f00ec1211c48579fdf0",
+        "name": "idHistorialEstadoLote",
+        "comment": "Identificador único del registro de historial.",
+        "dataType": "INT",
+        "default": "",
+        "options": 11,
+        "ui": {
+          "keys": 1,
+          "widthName": 155,
+          "widthComment": 293,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "96098a1c1d8844348d0b2": {
+        "id": "96098a1c1d8844348d0b2",
+        "tableId": "b2f00ec1211c48579fdf0",
+        "name": "idLote",
+        "comment": "Lote cuyo estado cambió.",
+        "dataType": "INT",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 156,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "f35b14aa4599404387a10": {
+        "id": "f35b14aa4599404387a10",
+        "tableId": "b2f00ec1211c48579fdf0",
+        "name": "estadoAnterior",
+        "comment": "Estado previo del lote (vacío si el lote es nuevo).",
+        "dataType": "VARCHAR(10)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 106,
+          "widthComment": 324,
+          "widthDataType": 85,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "82957f6c10ee47d5be315": {
+        "id": "82957f6c10ee47d5be315",
+        "tableId": "b2f00ec1211c48579fdf0",
+        "name": "estadoNuevo",
+        "comment": "Estado asignado: Pendiente, Aprobado o Rechazado.",
+        "dataType": "VARCHAR(10)",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 85,
+          "widthComment": 311,
+          "widthDataType": 85,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "3c84b338cb5c4d039b328": {
+        "id": "3c84b338cb5c4d039b328",
+        "tableId": "b2f00ec1211c48579fdf0",
+        "name": "responsableCambio",
+        "comment": "Supervisor que registró la decisión, si corresponde.",
+        "dataType": "VARCHAR(160)",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 127,
+          "widthComment": 330,
+          "widthDataType": 92,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "b4286f9886b840bc9617f": {
+        "id": "b4286f9886b840bc9617f",
+        "tableId": "b2f00ec1211c48579fdf0",
+        "name": "fechaCambio",
+        "comment": "Fecha y hora del cambio.",
+        "dataType": "DATETIME2(0)",
+        "default": "SYSDATETIME()",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 85,
+          "widthComment": 156,
+          "widthDataType": 92,
+          "widthDefault": 99
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "9c0eb552e51d450ab7c73": {
+        "id": "9c0eb552e51d450ab7c73",
+        "tableId": "b2f00ec1211c48579fdf0",
+        "name": "usuarioBD",
+        "comment": "Usuario de base de datos que ejecutó el cambio.",
+        "dataType": "VARCHAR(128)",
+        "default": "SUSER_SNAME()",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 71,
+          "widthComment": 299,
+          "widthDataType": 92,
+          "widthDefault": 99
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      }
+    },
+    "relationshipEntities": {
+      "9be8687fa1f54720bffae": {
+        "id": "9be8687fa1f54720bffae",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "onDelete": 2,
+        "onUpdate": 2,
+        "start": {
+          "tableId": "2ed6e3c8fb544dfa92c66",
+          "columnIds": [
+            "61f35c5467c54b2e9199c"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "ba0aec259ded42a4a0b42",
+          "columnIds": [
+            "1c4f846b218c41f48eba5"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "013aba94114a477183a7d": {
+        "id": "013aba94114a477183a7d",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "onDelete": 2,
+        "onUpdate": 2,
+        "start": {
+          "tableId": "ba0aec259ded42a4a0b42",
+          "columnIds": [
+            "52294cd76c734cd08c185"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "fb6b5bda83a44664a9e91",
+          "columnIds": [
+            "60629f32f74e47ac8e7cb"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "7c691ce4d573487095920": {
+        "id": "7c691ce4d573487095920",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "onDelete": 2,
+        "onUpdate": 2,
+        "start": {
+          "tableId": "41bf9f68f87b4834b47fa",
+          "columnIds": [
+            "8e17f95b8dd64053a84e0"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "3890e8548f0e467a94134",
+          "columnIds": [
+            "acb0efc7a02f4a53b2281"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "79268c3d8ae44965b67f8": {
+        "id": "79268c3d8ae44965b67f8",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "onDelete": 2,
+        "onUpdate": 2,
+        "start": {
+          "tableId": "4b278d7ce8f24124bdef7",
+          "columnIds": [
+            "f4d88c1d0c39487e9c8f4"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "337dbfc7ee3b4326b7a23",
+          "columnIds": [
+            "2aa433a30cb7402fbc3ab"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "64b8034741ab4293b4306": {
+        "id": "64b8034741ab4293b4306",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "onDelete": 2,
+        "onUpdate": 2,
+        "start": {
+          "tableId": "337dbfc7ee3b4326b7a23",
+          "columnIds": [
+            "aa3eea2cddda479c91bd8"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "9a82b4cd9a0f4830ac411",
+          "columnIds": [
+            "2b09a1836c2543ffa8110"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "627726e543e54bccb3280": {
+        "id": "627726e543e54bccb3280",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "onDelete": 2,
+        "onUpdate": 2,
+        "start": {
+          "tableId": "fb6b5bda83a44664a9e91",
+          "columnIds": [
+            "271e4e732f1e4344986bc"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "9a82b4cd9a0f4830ac411",
+          "columnIds": [
+            "fe1bf86b22a440c7abf82"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "12b3749f290b4ae69b8a5": {
+        "id": "12b3749f290b4ae69b8a5",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "onDelete": 2,
+        "onUpdate": 2,
+        "start": {
+          "tableId": "0224f5208e044932b8788",
+          "columnIds": [
+            "83b9550adbef4aa580848"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "8265fa675bbe44fea096e",
+          "columnIds": [
+            "668789fc5ee64e07a3d44"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "6be7693a053d462ba54d6": {
+        "id": "6be7693a053d462ba54d6",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "onDelete": 2,
+        "onUpdate": 2,
+        "start": {
+          "tableId": "9a82b4cd9a0f4830ac411",
+          "columnIds": [
+            "8809020b3a43498a9d11e"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "a68afb717de3407190350",
+          "columnIds": [
+            "d7d97cd5b7724b2186374"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "a36731baee054846b0ba7": {
+        "id": "a36731baee054846b0ba7",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "onDelete": 2,
+        "onUpdate": 2,
+        "start": {
+          "tableId": "3890e8548f0e467a94134",
+          "columnIds": [
+            "bec8b0d8972743c6a3c53"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "a68afb717de3407190350",
+          "columnIds": [
+            "25326f422ade40e4b4188"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "e061f02d0ffa4d4da523c": {
+        "id": "e061f02d0ffa4d4da523c",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "onDelete": 2,
+        "onUpdate": 2,
+        "start": {
+          "tableId": "a68afb717de3407190350",
+          "columnIds": [
+            "97d3ee602d7d45f281c34"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "a47dc1f1cdaa41409b5f9",
+          "columnIds": [
+            "1ec5e62989af4abaa36c7"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "f398d2acee94445680616": {
+        "id": "f398d2acee94445680616",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "onDelete": 2,
+        "onUpdate": 2,
+        "start": {
+          "tableId": "8265fa675bbe44fea096e",
+          "columnIds": [
+            "c97fe900c6b240f09990c"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "a47dc1f1cdaa41409b5f9",
+          "columnIds": [
+            "1ee046ab44254e039a452"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "6afaaaa66b0845edad6b3": {
+        "id": "6afaaaa66b0845edad6b3",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "onDelete": 2,
+        "onUpdate": 2,
+        "start": {
+          "tableId": "a68afb717de3407190350",
+          "columnIds": [
+            "97d3ee602d7d45f281c34"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "378e1c9dd24d49ef8813d",
+          "columnIds": [
+            "3a86ee44411643aebf0fe"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "16021a193ee34186b61f8": {
+        "id": "16021a193ee34186b61f8",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "onDelete": 2,
+        "onUpdate": 2,
+        "start": {
+          "tableId": "ed9e311f7d9d406ca7111",
+          "columnIds": [
+            "517b3f053f3e4302ba9e3"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "378e1c9dd24d49ef8813d",
+          "columnIds": [
+            "80ebddc08d1c4fd3a960a"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "93b5b971ff32481dadcd4": {
+        "id": "93b5b971ff32481dadcd4",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "onDelete": 2,
+        "onUpdate": 2,
+        "start": {
+          "tableId": "378e1c9dd24d49ef8813d",
+          "columnIds": [
+            "8a4b2548b0104819a0521"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "2d1188c6a91c4a09baa7a",
+          "columnIds": [
+            "449c22be17bb49a5a0540"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "57167259da92433499eb2": {
+        "id": "57167259da92433499eb2",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "onDelete": 2,
+        "onUpdate": 2,
+        "start": {
+          "tableId": "9a82b4cd9a0f4830ac411",
+          "columnIds": [
+            "8809020b3a43498a9d11e"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "90eddd68be944c6889708",
+          "columnIds": [
+            "9a30587be42b4116bdfef"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "46de85be36354596b115d": {
+        "id": "46de85be36354596b115d",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "onDelete": 2,
+        "onUpdate": 2,
+        "start": {
+          "tableId": "5201f27d43b744d986e10",
+          "columnIds": [
+            "4fd77929ab04464c837b4"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "90eddd68be944c6889708",
+          "columnIds": [
+            "5458897810134513b447e"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "c8837de40b834e2d9ace3": {
+        "id": "c8837de40b834e2d9ace3",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "onDelete": 2,
+        "onUpdate": 2,
+        "start": {
+          "tableId": "90eddd68be944c6889708",
+          "columnIds": [
+            "0fb05b67f3f34a26a0a75"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "793bd7d3ebb14603be2c2",
+          "columnIds": [
+            "6c74fd751b13409b9c088"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      },
+      "0482456dc4e6424db2a8e": {
+        "id": "0482456dc4e6424db2a8e",
+        "identification": false,
+        "relationshipType": 4,
+        "startRelationshipType": 2,
+        "onDelete": 2,
+        "onUpdate": 2,
+        "start": {
+          "tableId": "9a82b4cd9a0f4830ac411",
+          "columnIds": [
+            "8809020b3a43498a9d11e"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "b2f00ec1211c48579fdf0",
+          "columnIds": [
+            "96098a1c1d8844348d0b2"
+          ],
+          "x": 0,
+          "y": 0,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1796187121597,
+          "createAt": 1796187121597
+        }
+      }
+    },
+    "indexEntities": {},
+    "indexColumnEntities": {},
+    "memoEntities": {}
+  },
+  "lww": {}
+}

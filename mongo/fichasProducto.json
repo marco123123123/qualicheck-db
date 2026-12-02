@@ -1,0 +1,154 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "fichasProducto",
+  "type": "object",
+  "required": [
+    "_id",
+    "nombre",
+    "categoria",
+    "empresa",
+    "especificaciones",
+    "criterios",
+    "totalReclamos",
+    "ultimosReclamos"
+  ],
+  "properties": {
+    "_id": {
+      "type": "string",
+      "description": "Código (SKU) del producto",
+      "pattern": "^[A-Z]{3}-[A-Z0-9-]+$"
+    },
+    "nombre": {
+      "type": "string",
+      "minLength": 3
+    },
+    "descripcion": {
+      "type": "string"
+    },
+    "categoria": {
+      "enum": [
+        "Envases",
+        "Botellas",
+        "Tapas",
+        "Prendas",
+        "Conservas",
+        "Bebidas"
+      ]
+    },
+    "empresa": {
+      "type": "object",
+      "required": [
+        "ruc",
+        "razonSocial"
+      ],
+      "properties": {
+        "ruc": {
+          "type": "string",
+          "pattern": "^[0-9]{11}$"
+        },
+        "razonSocial": {
+          "type": "string"
+        }
+      }
+    },
+    "especificaciones": {
+      "type": "object",
+      "description": "Atributos propios de cada categoría (estructura flexible)"
+    },
+    "criterios": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "etapa",
+          "nombre",
+          "tipoEvaluacion",
+          "condicion"
+        ],
+        "properties": {
+          "etapa": {
+            "enum": [
+              "Materia prima",
+              "En proceso",
+              "Producto terminado"
+            ]
+          },
+          "nombre": {
+            "type": "string"
+          },
+          "tipoEvaluacion": {
+            "enum": [
+              "Cuantitativo",
+              "Cualitativo"
+            ]
+          },
+          "minimo": {
+            "type": [
+              "number",
+              "integer"
+            ]
+          },
+          "maximo": {
+            "type": [
+              "number",
+              "integer"
+            ]
+          },
+          "unidad": {
+            "type": "string"
+          },
+          "condicion": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "totalReclamos": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "ultimosReclamos": {
+      "type": "array",
+      "description": "Subconjunto con los 3 reclamos más recientes",
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "reclamoId",
+          "fecha",
+          "motivo",
+          "estado"
+        ],
+        "properties": {
+          "reclamoId": {
+            "type": "string",
+            "pattern": "^R-[0-9]{4}$"
+          },
+          "fecha": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "motivo": {
+            "type": "string"
+          },
+          "estado": {
+            "enum": [
+              "Abierto",
+              "En atención",
+              "Cerrado"
+            ]
+          }
+        }
+      }
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "actualizado": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

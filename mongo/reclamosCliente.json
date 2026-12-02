@@ -1,0 +1,167 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "reclamosCliente",
+  "type": "object",
+  "required": [
+    "_id",
+    "fechaReclamo",
+    "motivo",
+    "estado",
+    "cliente",
+    "despacho",
+    "lote",
+    "seguimiento"
+  ],
+  "properties": {
+    "_id": {
+      "type": "string",
+      "pattern": "^R-[0-9]{4}$"
+    },
+    "fechaReclamo": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "motivo": {
+      "type": "string",
+      "minLength": 3
+    },
+    "detalle": {
+      "type": "string",
+      "maxLength": 500
+    },
+    "estado": {
+      "enum": [
+        "Abierto",
+        "En atención",
+        "Cerrado"
+      ]
+    },
+    "empresaRuc": {
+      "type": "string",
+      "pattern": "^[0-9]{11}$"
+    },
+    "cliente": {
+      "type": "object",
+      "required": [
+        "tipoDocumento",
+        "numeroDocumento",
+        "nombre"
+      ],
+      "properties": {
+        "tipoDocumento": {
+          "enum": [
+            "DNI",
+            "RUC",
+            "CE"
+          ]
+        },
+        "numeroDocumento": {
+          "type": "string",
+          "pattern": "^[0-9]{8,12}$"
+        },
+        "nombre": {
+          "type": "string"
+        }
+      }
+    },
+    "despacho": {
+      "type": "object",
+      "required": [
+        "codigo",
+        "fecha",
+        "cantidad"
+      ],
+      "properties": {
+        "codigo": {
+          "type": "string"
+        },
+        "fecha": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "cantidad": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "lote": {
+      "type": "object",
+      "required": [
+        "codigo",
+        "productoCodigo",
+        "producto"
+      ],
+      "properties": {
+        "codigo": {
+          "type": "string",
+          "pattern": "^L-"
+        },
+        "productoCodigo": {
+          "type": "string"
+        },
+        "producto": {
+          "type": "string"
+        }
+      }
+    },
+    "seguimiento": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "fecha",
+          "estado",
+          "comentario",
+          "usuario"
+        ],
+        "properties": {
+          "fecha": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "estado": {
+            "enum": [
+              "Abierto",
+              "En atención",
+              "Cerrado"
+            ]
+          },
+          "comentario": {
+            "type": "string"
+          },
+          "usuario": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "evidencias": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "tipo",
+          "url"
+        ],
+        "properties": {
+          "tipo": {
+            "enum": [
+              "foto",
+              "video",
+              "documento"
+            ]
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https://"
+          }
+        }
+      }
+    },
+    "respuesta": {
+      "type": "string"
+    }
+  }
+}
